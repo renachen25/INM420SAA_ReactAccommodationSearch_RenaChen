@@ -1,0 +1,97 @@
+.search-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  align-items: flex-start;
+  border: none;
+  border-bottom: 1px solid #e8e8e8;
+  position: relative;
+}
+
+.search-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-field label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+  font-size: 0.85rem;
+  text-transform: none;
+  letter-spacing: 0px;
+}
+
+.search-field input,
+.search-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 0.75rem 0;
+  border: none;
+  border-bottom: 1px solid #e8e8e8;
+  border-radius: 0;
+  font-size: 0.95rem;
+  transition: all 0.3s;
+  background-color: transparent;
+  font-weight: 400;
+}
+
+.search-field input:focus,
+.search-field select:focus {
+  outline: none;
+  border-bottom-color: #1a1a1a;
+  box-shadow: none;
+}
+
+/* Guests column: keep underline clear of the absolutely positioned Search button */
+.search-field:nth-last-child(2) input,
+.search-field:nth-last-child(2) select {
+  width: calc(100% - 7.5rem);
+  box-sizing: border-box;
+}
+
+.search-button {
+  background-color: #f07167;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+  text-transform: none;
+  letter-spacing: 0px;
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+.search-button:hover {
+  background-color: #d95a50;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  .search-bar {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+    padding-bottom: 2rem;
+  }
+
+  .search-field:nth-last-child(2) input,
+  .search-field:nth-last-child(2) select {
+    width: 100%;
+  }
+
+  .search-button {
+    position: static;
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.85rem 1rem;
+    align-self: stretch;
+    box-sizing: border-box;
+  }
+}
