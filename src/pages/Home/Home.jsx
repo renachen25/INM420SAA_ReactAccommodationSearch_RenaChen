@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import SearchBar from '../../components/SearchBar/SearchBar'
 import ListingCard from '../../components/ListingCard/ListingCard'
 import { mockAccommodations } from '../../data/accommodations'
-import heroImage from '../../assets/images/Modern_Bathroom_original_1712986.jpg'
+import heroImage from '../../assets/images/Modern_Brown_Bedroom_original_618535.jpg'
 import {
   VacationRentalIcon,
   HotelIcon,
@@ -62,7 +62,7 @@ function Home() {
       </section>
 
       <section className="accommodation-types-section">
-        <h2>Search by <span className="highlight">All our accommodation type</span></h2>
+        <h2><span className="search-by-text">Search by</span> <span className="highlight">All our accommodation type</span></h2>
         <div className="types-carousel">
           {accommodationTypes.map((type, index) => (
             <div key={index} className="type-item">

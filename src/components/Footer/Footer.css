@@ -1,4 +1,6 @@
 .footer {
+  position: relative;
+  overflow: hidden;
   background-color: #2a8fa0;
   color: #e9e9e9;
   padding: 4rem 2rem 2rem;
@@ -43,11 +45,58 @@
 }
 
 .footer-bottom {
+  position: relative;
+  z-index: 1;
   text-align: center;
   border-top: 1px solid #e8e8e8;
   padding-top: 1.5rem;
+  padding-right: 1rem;
   font-size: 0.85rem;
   color: #ffffff;
+}
+
+.footer-bottom p {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-label-wrap {
+  position: absolute;
+  right: -6.25rem;
+  bottom: -5.5rem;
+  z-index: 0;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.footer-label-wrap .footer-label {
+  display: block;
+  width: auto;
+  height: 22rem;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.footer-label-logo-link {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  line-height: 0;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.footer-label-logo {
+  display: block;
+  height: 4.25rem;
+  width: auto;
+  object-fit: contain;
+  /* Dark logo reads clearly on the label graphic */
+  filter: brightness(0) invert(1);
 }
 
 @media (max-width: 768px) {
@@ -83,5 +132,19 @@
   .footer-bottom {
     font-size: 0.75rem;
     padding-top: 1rem;
+    padding-right: 0.75rem;
+  }
+
+  .footer-label-wrap {
+    right: -4.75rem;
+    bottom: -4.5rem;
+  }
+
+  .footer-label-wrap .footer-label {
+    height: 17rem;
+  }
+
+  .footer-label-logo {
+    height: 3.25rem;
   }
 }

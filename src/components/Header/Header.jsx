@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import './Header.css'
-import tripnestLogo from '../../assets/images/Logo2@4x.png'
+import tripnestLogo from '../../assets/images/Logo2.png'
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)

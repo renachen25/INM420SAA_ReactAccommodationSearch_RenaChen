@@ -1,12 +1,12 @@
 .filters {
-  background: #f5f1e8;
+  background: #f5f0e6;
   padding: 2rem;
   border-radius: 16px;
   box-shadow: none;
   height: fit-content;
   position: sticky;
   top: 100px;
-  border: 1px solid #e8d9c3;
+  border: 2px solid #e8d9c3;
 }
 
 .filters h2 {
@@ -64,7 +64,7 @@
 }
 
 .checkbox-label input[type='radio']:checked {
-  background-color: #f5f1e8;
+  background-color: #ffffff;
   background-image: radial-gradient(
     circle,
     #f07167 0%,

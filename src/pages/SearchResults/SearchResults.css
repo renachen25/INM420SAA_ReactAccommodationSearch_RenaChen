@@ -1,7 +1,7 @@
 .search-results-page {
   min-height: calc(100vh - 200px);
   padding: 2rem 0;
-  background-color: #f5f1e8;
+  background-color: #ffffff;
 }
 
 .search-results-container {
@@ -12,6 +12,10 @@
 
 .search-bar-section {
   margin-bottom: 2rem;
+}
+
+.search-bar-section .search-bar {
+  border: 2px solid #2a8fa0;
 }
 
 .results-layout {
@@ -25,7 +29,7 @@
 }
 
 .listings-section {
-  background-color: #f5f1e8;
+  background-color: #ffffff;
   padding: 0;
   border-radius: 0;
 }
@@ -41,6 +45,11 @@
   font-weight: 400;
 }
 
+.results-header .search-by-text {
+  color: #41282d;
+  font-weight: 400;
+}
+
 .results-count {
   color: #999;
   font-size: 0.9rem;
@@ -48,7 +57,7 @@
 
 .listings-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 1.5rem;
 }
 
@@ -77,6 +86,6 @@
   }
 
   .listings-grid {
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   }
 }

@@ -61,8 +61,8 @@
   height: 40px;
   width: auto;
   /* Treat black pixels as transparent (asset has no alpha channel) */
-  -webkit-mask-image: url('../../assets/images/Logo2@4x.png');
-  mask-image: url('../../assets/images/Logo2@4x.png');
+  -webkit-mask-image: url('../../assets/images/Logo2.png');
+  mask-image: url('../../assets/images/Logo2.png');
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-size: contain;

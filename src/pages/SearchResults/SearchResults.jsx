@@ -52,7 +52,13 @@ function SearchResults() {
 
           <main className="listings-section">
             <div className="results-header">
-              <h2>{searchQuery ? `Results for "${searchQuery}"` : 'Available Accommodations'}</h2>
+              <h2>
+                {searchQuery ? (
+                  `Results for "${searchQuery}"`
+                ) : (
+                  <span className="search-by-text">Available Accommodations</span>
+                )}
+              </h2>
               <p className="results-count">Found {filteredAccommodations.length} results</p>
             </div>
 

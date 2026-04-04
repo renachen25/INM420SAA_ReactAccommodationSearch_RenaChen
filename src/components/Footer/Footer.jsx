@@ -1,4 +1,7 @@
+import { Link } from 'react-router-dom'
 import './Footer.css'
+import label3 from '../../assets/images/Label3.png'
+import tripnestLogo from '../../assets/images/Logo2.png'
 
 function Footer() {
   return (
@@ -24,6 +27,16 @@ function Footer() {
       </div>
       <div className="footer-bottom">
         <p>&copy; 2026 TripNest. All rights reserved.</p>
+        <div className="footer-label-wrap">
+          <img src={label3} alt="" className="footer-label" />
+          <Link
+            to="/"
+            className="footer-label-logo-link"
+            aria-label="TripNest home"
+          >
+            <img src={tripnestLogo} alt="" className="footer-label-logo" />
+          </Link>
+        </div>
       </div>
     </footer>
   )

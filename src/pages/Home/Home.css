@@ -69,6 +69,11 @@
   font-weight: 300;
 }
 
+.accommodation-types-section .search-by-text {
+  color: #41282d;
+  font-weight: 400;
+}
+
 .accommodation-types-section .highlight {
   color: #f07167; /* Coral highlight matching the icons */
   font-weight: 400;
@@ -145,7 +150,7 @@
   text-align: left;
   font-size: 2.2rem;
   margin-bottom: 2rem;
-  color: #1a1a1a;
+  color: #41282d;
   font-weight: 500;
   letter-spacing: 0.5px;
 }
