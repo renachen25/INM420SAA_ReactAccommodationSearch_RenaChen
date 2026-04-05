@@ -1,6 +1,6 @@
 .detail-section {
   background: #f5f1e8;
-  border-radius: 0;
+  border-radius: 20px;
   box-shadow: none;
   padding: 3rem;
   border: 1px solid #e8d9c3;
@@ -124,7 +124,7 @@
 }
 
 .detail-booking {
-  text-align: center;
+  text-align: right;
 }
 
 .booking-button {
@@ -132,7 +132,7 @@
   color: white;
   padding: 1rem 3rem;
   font-size: 0.95rem;
-  border-radius: 4px;
+  border-radius: 12px;
   font-weight: 600;
   transition: all 0.3s;
   text-transform: none;

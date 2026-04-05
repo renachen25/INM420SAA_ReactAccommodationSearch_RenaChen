@@ -16,6 +16,7 @@
 
 .search-bar-section .search-bar {
   border: 2px solid #2a8fa0;
+  background-color: rgba(42, 143, 160, 0.1);
 }
 
 .results-layout {
